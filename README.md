@@ -139,3 +139,4 @@ Tables are created automatically on API startup via SQLAlchemy. Manual schema: `
 ## License
 
 MIT — portfolio and educational use.
+"# AlgoVision" 
